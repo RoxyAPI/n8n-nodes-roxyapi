@@ -29,7 +29,7 @@ export const crystalsDescription: INodeProperties[] = [
 				name: 'Get Crystal',
 				value: 'getCrystal',
 				action: 'Get crystal',
-				description: 'Get crystal by ID: Crystal healing properties API',
+				description: 'Get crystal by ID: Crystal meanings API',
 				routing: {
 					request: {
 						method: 'GET',
@@ -1295,7 +1295,7 @@ export const crystalsDescription: INodeProperties[] = [
 				],
 				default: 'Water',
 				description:
-					'Filter by elemental association, case-insensitive. Valid values: Earth, Water, Fire, Air, Storm.',
+					'Filter by elemental association, case-insensitive. Valid values: Earth, Water, Fire, Air.',
 				routing: {
 					send: {
 						type: 'query',

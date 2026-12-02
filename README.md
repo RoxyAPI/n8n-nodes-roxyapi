@@ -454,7 +454,7 @@ Crystal healing API covering the most popular and widely-searched healing crysta
 - **List Crystal Colors**: List crystal colors: Crystal color filter API
 - **List Crystal Planets**: List crystal planets: Planetary ruler filter API
 - **List Crystals**: List all crystals: Crystal healing database API
-- **Get Crystal**: Get crystal by id: Crystal healing properties API
+- **Get Crystal**: Get crystal by id: Crystal meanings API
 
 ### Dream
 
