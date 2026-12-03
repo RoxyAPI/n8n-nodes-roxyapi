@@ -129,7 +129,7 @@ export const resourceProperties: INodeProperties[] = [
 				name: 'Tarot',
 				value: 'tarot',
 				description:
-					'Tarot reading API with the complete 78-card Rider-Waite-Smith deck and card meanings for love, career, health, and spiritual growth',
+					'Tarot reading API with an original 78-card deck that takes your brand colours, and card meanings in the Rider-Waite-Smith tradition for love, career, health, and spiritual growth',
 			},
 			{
 				name: 'Usage',

@@ -1481,7 +1481,7 @@ export const crystalsDescription: INodeProperties[] = [
 		placeholder: 'e.g. love',
 		required: true,
 		description:
-			'Search query (2-50 characters). Matches against crystal names, keywords, descriptions, and meaning fields.',
+			'Search query (2-50 characters). Matches words and word beginnings in crystal names, keywords, descriptions, and meaning fields, case and accent insensitive, with typos forgiven.',
 		routing: {
 			send: {
 				type: 'query',

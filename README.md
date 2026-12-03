@@ -388,7 +388,7 @@ Kabbalah API for gematria, the 72 names, the Tree of Life and the Hebrew birthda
 
 ### Tarot
 
-Tarot reading API with the complete 78-card Rider-Waite-Smith deck and card meanings for love, career, health, and spiritual growth.
+Tarot reading API with an original 78-card deck that takes your brand colours, and card meanings in the Rider-Waite-Smith tradition for love, career, health, and spiritual growth.
 
 - **List Cards**: List all 78 tarot cards: Tarot deck catalog API
 - **Get Card**: Get tarot card by id: Tarot card meaning API

@@ -769,7 +769,7 @@ export const tarotDescription: INodeProperties[] = [
 				default: '',
 				placeholder: 'e.g. reading-2f9c1a',
 				description:
-					'Optional seed for reproducible results. Same seed + same question = same answer.',
+					'Optional seed for reproducible results. The same seed always draws the same card, whatever the question, so build it from your user and the question (for example user-42: plus a hash of the question) to give each question one answer.',
 				routing: {
 					send: {
 						type: 'body',
