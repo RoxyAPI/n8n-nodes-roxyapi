@@ -3111,6 +3111,62 @@ export const vedicAstrologyDescription: INodeProperties[] = [
 				},
 			},
 			{
+				displayName: 'Language',
+				name: 'lang',
+				type: 'options',
+				options: [
+					{
+						name: 'English',
+						value: 'en',
+					},
+					{
+						name: 'French',
+						value: 'fr',
+					},
+					{
+						name: 'German',
+						value: 'de',
+					},
+					{
+						name: 'Hindi',
+						value: 'hi',
+					},
+					{
+						name: 'Portuguese',
+						value: 'pt',
+					},
+					{
+						name: 'Russian',
+						value: 'ru',
+					},
+					{
+						name: 'Simplified Chinese',
+						value: 'zh-Hans',
+					},
+					{
+						name: 'Spanish',
+						value: 'es',
+					},
+					{
+						name: 'Traditional Chinese',
+						value: 'zh-Hant',
+					},
+					{
+						name: 'Turkish',
+						value: 'tr',
+					},
+				],
+				default: 'en',
+				description:
+					'Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.',
+				routing: {
+					send: {
+						type: 'query',
+						property: 'lang',
+					},
+				},
+			},
+			{
 				displayName: 'Timezone',
 				name: 'timezone',
 				type: 'string',

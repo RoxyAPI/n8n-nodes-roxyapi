@@ -473,6 +473,22 @@ export const reportsDescription: INodeProperties[] = [
 				},
 			},
 			{
+				displayName: 'Save Token',
+				name: 'saveToken',
+				type: 'string',
+				typeOptions: { password: true },
+				default: '',
+				placeholder: 'e.g. 1767225600.q3Vb0mK8xZp2LwT9sRcE4a',
+				description:
+					'The saveToken an earlier response returned. Send it with the same request in another format within 30 minutes, for example the PDF of a report just shown as HTML, and that call is not billed.',
+				routing: {
+					send: {
+						type: 'body',
+						property: 'saveToken',
+					},
+				},
+			},
+			{
 				displayName: 'Year Boundary',
 				name: 'yearBoundary',
 				type: 'options',
@@ -757,6 +773,22 @@ export const reportsDescription: INodeProperties[] = [
 					send: {
 						type: 'body',
 						property: 'readings',
+					},
+				},
+			},
+			{
+				displayName: 'Save Token',
+				name: 'saveToken',
+				type: 'string',
+				typeOptions: { password: true },
+				default: '',
+				placeholder: 'e.g. 1767225600.q3Vb0mK8xZp2LwT9sRcE4a',
+				description:
+					'The saveToken an earlier response returned. Send it with the same request in another format within 30 minutes, for example the PDF of a report just shown as HTML, and that call is not billed.',
+				routing: {
+					send: {
+						type: 'body',
+						property: 'saveToken',
 					},
 				},
 			},
@@ -1045,6 +1077,22 @@ export const reportsDescription: INodeProperties[] = [
 				},
 			},
 			{
+				displayName: 'Save Token',
+				name: 'saveToken',
+				type: 'string',
+				typeOptions: { password: true },
+				default: '',
+				placeholder: 'e.g. 1767225600.q3Vb0mK8xZp2LwT9sRcE4a',
+				description:
+					'The saveToken an earlier response returned. Send it with the same request in another format within 30 minutes, for example the PDF of a report just shown as HTML, and that call is not billed.',
+				routing: {
+					send: {
+						type: 'body',
+						property: 'saveToken',
+					},
+				},
+			},
+			{
 				displayName: 'Timezone',
 				name: 'timezone',
 				type: 'string',
@@ -1291,6 +1339,22 @@ export const reportsDescription: INodeProperties[] = [
 					send: {
 						type: 'body',
 						property: 'readings',
+					},
+				},
+			},
+			{
+				displayName: 'Save Token',
+				name: 'saveToken',
+				type: 'string',
+				typeOptions: { password: true },
+				default: '',
+				placeholder: 'e.g. 1767225600.q3Vb0mK8xZp2LwT9sRcE4a',
+				description:
+					'The saveToken an earlier response returned. Send it with the same request in another format within 30 minutes, for example the PDF of a report just shown as HTML, and that call is not billed.',
+				routing: {
+					send: {
+						type: 'body',
+						property: 'saveToken',
 					},
 				},
 			},
@@ -1604,6 +1668,22 @@ export const reportsDescription: INodeProperties[] = [
 					},
 				},
 			},
+			{
+				displayName: 'Save Token',
+				name: 'saveToken',
+				type: 'string',
+				typeOptions: { password: true },
+				default: '',
+				placeholder: 'e.g. 1767225600.q3Vb0mK8xZp2LwT9sRcE4a',
+				description:
+					'The saveToken an earlier response returned. Send it with the same request in another format within 30 minutes, for example the PDF of a report just shown as HTML, and that call is not billed.',
+				routing: {
+					send: {
+						type: 'body',
+						property: 'saveToken',
+					},
+				},
+			},
 		],
 	},
 	{
@@ -1853,6 +1933,22 @@ export const reportsDescription: INodeProperties[] = [
 				},
 			},
 			{
+				displayName: 'Save Token',
+				name: 'saveToken',
+				type: 'string',
+				typeOptions: { password: true },
+				default: '',
+				placeholder: 'e.g. 1767225600.q3Vb0mK8xZp2LwT9sRcE4a',
+				description:
+					'The saveToken an earlier response returned. Send it with the same request in another format within 30 minutes, for example the PDF of a report just shown as HTML, and that call is not billed.',
+				routing: {
+					send: {
+						type: 'body',
+						property: 'saveToken',
+					},
+				},
+			},
+			{
 				displayName: 'Target Date',
 				name: 'targetDate',
 				type: 'string',
@@ -2076,6 +2172,22 @@ export const reportsDescription: INodeProperties[] = [
 					},
 				},
 			},
+			{
+				displayName: 'Save Token',
+				name: 'saveToken',
+				type: 'string',
+				typeOptions: { password: true },
+				default: '',
+				placeholder: 'e.g. 1767225600.q3Vb0mK8xZp2LwT9sRcE4a',
+				description:
+					'The saveToken an earlier response returned. Send it with the same request in another format within 30 minutes, for example the PDF of a report just shown as HTML, and that call is not billed.',
+				routing: {
+					send: {
+						type: 'body',
+						property: 'saveToken',
+					},
+				},
+			},
 		],
 	},
 	{
@@ -2223,6 +2335,22 @@ export const reportsDescription: INodeProperties[] = [
 					send: {
 						type: 'body',
 						property: 'readings',
+					},
+				},
+			},
+			{
+				displayName: 'Save Token',
+				name: 'saveToken',
+				type: 'string',
+				typeOptions: { password: true },
+				default: '',
+				placeholder: 'e.g. 1767225600.q3Vb0mK8xZp2LwT9sRcE4a',
+				description:
+					'The saveToken an earlier response returned. Send it with the same request in another format within 30 minutes, for example the PDF of a report just shown as HTML, and that call is not billed.',
+				routing: {
+					send: {
+						type: 'body',
+						property: 'saveToken',
 					},
 				},
 			},
@@ -2581,6 +2709,22 @@ export const reportsDescription: INodeProperties[] = [
 					send: {
 						type: 'body',
 						property: 'readings',
+					},
+				},
+			},
+			{
+				displayName: 'Save Token',
+				name: 'saveToken',
+				type: 'string',
+				typeOptions: { password: true },
+				default: '',
+				placeholder: 'e.g. 1767225600.q3Vb0mK8xZp2LwT9sRcE4a',
+				description:
+					'The saveToken an earlier response returned. Send it with the same request in another format within 30 minutes, for example the PDF of a report just shown as HTML, and that call is not billed.',
+				routing: {
+					send: {
+						type: 'body',
+						property: 'saveToken',
 					},
 				},
 			},
