@@ -889,6 +889,44 @@ export const astrologyDescription: INodeProperties[] = [
 				},
 			},
 			{
+				displayName: 'Latitude',
+				name: 'latitude',
+				type: 'number',
+				default: 40.7128,
+				typeOptions: {
+					minValue: -90,
+					maxValue: 90,
+					numberPrecision: 6,
+				},
+				description:
+					'Optional birth latitude in decimal degrees (-90 to 90). Positions and aspects do not depend on it; send the latitude and longitude given to POST /astrology/natal-chart and every aspect reads exactly as that chart reads it.',
+				routing: {
+					send: {
+						type: 'body',
+						property: 'latitude',
+					},
+				},
+			},
+			{
+				displayName: 'Longitude',
+				name: 'longitude',
+				type: 'number',
+				default: -74.006,
+				typeOptions: {
+					minValue: -180,
+					maxValue: 180,
+					numberPrecision: 6,
+				},
+				description:
+					'Optional birth longitude in decimal degrees (-180 to 180), sent with latitude so the aspect readings match the natal chart of the same birth',
+				routing: {
+					send: {
+						type: 'body',
+						property: 'longitude',
+					},
+				},
+			},
+			{
 				displayName: 'Planets',
 				name: 'planets',
 				type: 'json',
