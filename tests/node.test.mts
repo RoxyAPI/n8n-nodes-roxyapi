@@ -93,6 +93,22 @@ test('every spec field is a parameter that sends the spec property', () => {
 	}
 });
 
+test('an operation name never only repeats its resource, as n8n verification requires', () => {
+	const name = new Map(
+		model.resources.flatMap((r) => r.operations.map((o) => [`${r.value}.${o.value}`, o.name])),
+	);
+	assert.deepEqual(
+		[
+			'crystals.getCrystal',
+			'crystals.searchCrystals',
+			'angelNumbers.listAngelNumbers',
+			'languages.listLanguages',
+			'angelNumbers.getDailyAngelNumber',
+		].map((k) => name.get(k)),
+		['Get', 'Search', 'List', 'List', 'Get Daily Angel Number'],
+	);
+});
+
 test('every UI string is in the Latin script, as n8n verification requires', () => {
 	const strings = (v: unknown): string[] =>
 		typeof v === 'string'

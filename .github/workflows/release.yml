@@ -60,9 +60,17 @@ jobs:
           echo "export const VERSION = '$VERSION';" > nodes/RoxyApi/version.ts
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
 
-      - name: Typecheck and test
+      # n8n verification rejects an update over a lint warning, so a warning blocks the publish.
+      - name: Lint, typecheck and test
         if: steps.bump.outcome == 'success'
-        run: npm run typecheck && npm test
+        run: npm run lint && npm run typecheck && npm test
+
+      # The pinned toolchain lags the rules n8n reviews with; its latest scanner does not.
+      - name: Scan with the current n8n verification rules
+        if: steps.bump.outcome == 'success'
+        run: |
+          npx -y @n8n/scan-community-package@latest . --output "$RUNNER_TEMP/scan.json"
+          jq -e '.warnings == []' "$RUNNER_TEMP/scan.json" || { jq '.warnings' "$RUNNER_TEMP/scan.json"; exit 1; }
 
       # In GitHub Actions the n8n release command lints, builds and runs npm publish with
       # provenance, which n8n requires of every community node. npm authenticates through

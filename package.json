@@ -51,7 +51,7 @@
 	"scripts": {
 		"generate": "node scripts/generate.mts && eslint --fix nodes/RoxyApi/resources && prettier --write --log-level warn nodes/RoxyApi",
 		"build": "n8n-node build",
-		"lint": "n8n-node lint",
+		"lint": "eslint . --max-warnings 0",
 		"format": "prettier --write .",
 		"format:check": "prettier --check .",
 		"typecheck": "tsc --noEmit -p tsconfig.scripts.json",
@@ -78,7 +78,7 @@
 		]
 	},
 	"devDependencies": {
-		"@n8n/node-cli": "0.54.6",
+		"@n8n/node-cli": "0.59.11",
 		"@types/node": "^24.0.0",
 		"@types/pluralize": "0.0.33",
 		"eslint": "9.39.5",
