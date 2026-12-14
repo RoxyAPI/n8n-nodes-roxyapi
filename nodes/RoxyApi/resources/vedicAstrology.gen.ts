@@ -7268,7 +7268,7 @@ export const vedicAstrologyDescription: INodeProperties[] = [
 				type: 'json',
 				default: '[\n  6,\n  8,\n  12\n]',
 				description:
-					'Houses whose significators count as loss, 1 to 12. Defaults to the convention, 6 and 8 and 12.',
+					'Houses whose significators count as loss, 1 to 12. Defaults to the convention, 6, 8, and 12.',
 				routing: {
 					send: {
 						type: 'body',
