@@ -26,7 +26,7 @@ export const angelNumbersDescription: INodeProperties[] = [
 				},
 			},
 			{
-				name: 'Get Angel Number',
+				name: 'Get',
 				value: 'getAngelNumber',
 				action: 'Get angel number',
 				description: 'Get angel number meaning: Angel number lookup API',
@@ -50,7 +50,7 @@ export const angelNumbersDescription: INodeProperties[] = [
 				},
 			},
 			{
-				name: 'List Angel Numbers',
+				name: 'List',
 				value: 'listAngelNumbers',
 				action: 'List angel numbers',
 				description: 'List all angel numbers: Angel number catalog API',

@@ -186,6 +186,17 @@ export function titleCase(identifier: string): string {
 		.join(' ');
 }
 
+/**
+ * The editor shows the resource above the operation, so n8n lint rejects a name that only
+ * repeats it: `getCrystal` under Crystals is "Get". The stored value never changes.
+ */
+function operationName(operationId: string, resource: string): string {
+	const [verb, ...object] = words(operationId);
+	return verb && singular(object.join(' ')) === singular(words(resource).join(' '))
+		? titleCase(verb)
+		: titleCase(operationId);
+}
+
 function sentenceCase(identifier: string): string {
 	const text = words(identifier)
 		.map((w) => WORDS[w] ?? w)
@@ -393,7 +404,7 @@ export function buildModel(spec: Spec): NodeModel {
 
 			resource.operations.push({
 				value: op.operationId,
-				name: titleCase(op.operationId),
+				name: operationName(op.operationId, value),
 				action: sentenceCase(op.operationId),
 				description: plain(op.summary, 1),
 				method: upper,

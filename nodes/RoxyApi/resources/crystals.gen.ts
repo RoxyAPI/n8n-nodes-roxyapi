@@ -14,6 +14,18 @@ export const crystalsDescription: INodeProperties[] = [
 		},
 		options: [
 			{
+				name: 'Get',
+				value: 'getCrystal',
+				action: 'Get crystal',
+				description: 'Get crystal by ID: Crystal meanings API',
+				routing: {
+					request: {
+						method: 'GET',
+						url: '=/crystals/{{encodeURIComponent($parameter["id"])}}',
+					},
+				},
+			},
+			{
 				name: 'Get Birthstones',
 				value: 'getBirthstones',
 				action: 'Get birthstones',
@@ -22,18 +34,6 @@ export const crystalsDescription: INodeProperties[] = [
 					request: {
 						method: 'GET',
 						url: '=/crystals/birthstone/{{encodeURIComponent($parameter["month"])}}',
-					},
-				},
-			},
-			{
-				name: 'Get Crystal',
-				value: 'getCrystal',
-				action: 'Get crystal',
-				description: 'Get crystal by ID: Crystal meanings API',
-				routing: {
-					request: {
-						method: 'GET',
-						url: '=/crystals/{{encodeURIComponent($parameter["id"])}}',
 					},
 				},
 			},
@@ -110,6 +110,18 @@ export const crystalsDescription: INodeProperties[] = [
 				},
 			},
 			{
+				name: 'List',
+				value: 'listCrystals',
+				action: 'List crystals',
+				description: 'List all crystals: Crystal healing database API',
+				routing: {
+					request: {
+						method: 'GET',
+						url: '/crystals',
+					},
+				},
+			},
+			{
 				name: 'List Crystal Colors',
 				value: 'listCrystalColors',
 				action: 'List crystal colors',
@@ -134,19 +146,7 @@ export const crystalsDescription: INodeProperties[] = [
 				},
 			},
 			{
-				name: 'List Crystals',
-				value: 'listCrystals',
-				action: 'List crystals',
-				description: 'List all crystals: Crystal healing database API',
-				routing: {
-					request: {
-						method: 'GET',
-						url: '/crystals',
-					},
-				},
-			},
-			{
-				name: 'Search Crystals',
+				name: 'Search',
 				value: 'searchCrystals',
 				action: 'Search crystals',
 				description: 'Search crystals: Crystal search API',
@@ -158,23 +158,21 @@ export const crystalsDescription: INodeProperties[] = [
 				},
 			},
 		],
-		default: 'getBirthstones',
+		default: 'getCrystal',
 	},
 	{
-		displayName: 'Month',
-		name: 'month',
-		type: 'number',
-		default: 2,
-		typeOptions: {
-			minValue: 1,
-			maxValue: 12,
-		},
+		displayName: 'ID',
+		name: 'id',
+		type: 'string',
+		default: '',
+		placeholder: 'e.g. amethyst',
 		required: true,
-		description: 'Birth month as a number from 1 (January) to 12 (December)',
+		description:
+			'URL-safe crystal identifier, case-insensitive (e.g., "amethyst", "Amethyst", "rose-quartz" all resolve). Must match an entry in the database.',
 		displayOptions: {
 			show: {
 				resource: ['crystals'],
-				operation: ['getBirthstones'],
+				operation: ['getCrystal'],
 			},
 		},
 	},
@@ -187,7 +185,7 @@ export const crystalsDescription: INodeProperties[] = [
 		displayOptions: {
 			show: {
 				resource: ['crystals'],
-				operation: ['getBirthstones'],
+				operation: ['getCrystal'],
 			},
 		},
 		options: [
@@ -250,18 +248,20 @@ export const crystalsDescription: INodeProperties[] = [
 		],
 	},
 	{
-		displayName: 'ID',
-		name: 'id',
-		type: 'string',
-		default: '',
-		placeholder: 'e.g. amethyst',
+		displayName: 'Month',
+		name: 'month',
+		type: 'number',
+		default: 2,
+		typeOptions: {
+			minValue: 1,
+			maxValue: 12,
+		},
 		required: true,
-		description:
-			'URL-safe crystal identifier, case-insensitive (e.g., "amethyst", "Amethyst", "rose-quartz" all resolve). Must match an entry in the database.',
+		description: 'Birth month as a number from 1 (January) to 12 (December)',
 		displayOptions: {
 			show: {
 				resource: ['crystals'],
-				operation: ['getCrystal'],
+				operation: ['getBirthstones'],
 			},
 		},
 	},
@@ -274,7 +274,7 @@ export const crystalsDescription: INodeProperties[] = [
 		displayOptions: {
 			show: {
 				resource: ['crystals'],
-				operation: ['getCrystal'],
+				operation: ['getBirthstones'],
 			},
 		},
 		options: [
@@ -1062,148 +1062,6 @@ export const crystalsDescription: INodeProperties[] = [
 		displayOptions: {
 			show: {
 				resource: ['crystals'],
-				operation: ['listCrystalColors'],
-			},
-		},
-		options: [
-			{
-				displayName: 'Language',
-				name: 'lang',
-				type: 'options',
-				options: [
-					{
-						name: 'English',
-						value: 'en',
-					},
-					{
-						name: 'French',
-						value: 'fr',
-					},
-					{
-						name: 'German',
-						value: 'de',
-					},
-					{
-						name: 'Hindi',
-						value: 'hi',
-					},
-					{
-						name: 'Portuguese',
-						value: 'pt',
-					},
-					{
-						name: 'Russian',
-						value: 'ru',
-					},
-					{
-						name: 'Simplified Chinese',
-						value: 'zh-Hans',
-					},
-					{
-						name: 'Spanish',
-						value: 'es',
-					},
-					{
-						name: 'Traditional Chinese',
-						value: 'zh-Hant',
-					},
-					{
-						name: 'Turkish',
-						value: 'tr',
-					},
-				],
-				default: 'en',
-				description:
-					'Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.',
-				routing: {
-					send: {
-						type: 'query',
-						property: 'lang',
-					},
-				},
-			},
-		],
-	},
-	{
-		displayName: 'Options',
-		name: 'options',
-		type: 'collection',
-		placeholder: 'Add Option',
-		default: {},
-		displayOptions: {
-			show: {
-				resource: ['crystals'],
-				operation: ['listCrystalPlanets'],
-			},
-		},
-		options: [
-			{
-				displayName: 'Language',
-				name: 'lang',
-				type: 'options',
-				options: [
-					{
-						name: 'English',
-						value: 'en',
-					},
-					{
-						name: 'French',
-						value: 'fr',
-					},
-					{
-						name: 'German',
-						value: 'de',
-					},
-					{
-						name: 'Hindi',
-						value: 'hi',
-					},
-					{
-						name: 'Portuguese',
-						value: 'pt',
-					},
-					{
-						name: 'Russian',
-						value: 'ru',
-					},
-					{
-						name: 'Simplified Chinese',
-						value: 'zh-Hans',
-					},
-					{
-						name: 'Spanish',
-						value: 'es',
-					},
-					{
-						name: 'Traditional Chinese',
-						value: 'zh-Hant',
-					},
-					{
-						name: 'Turkish',
-						value: 'tr',
-					},
-				],
-				default: 'en',
-				description:
-					'Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.',
-				routing: {
-					send: {
-						type: 'query',
-						property: 'lang',
-					},
-				},
-			},
-		],
-	},
-	{
-		displayName: 'Options',
-		name: 'options',
-		type: 'collection',
-		placeholder: 'Add Option',
-		default: {},
-		displayOptions: {
-			show: {
-				resource: ['crystals'],
 				operation: ['listCrystals'],
 			},
 		},
@@ -1468,6 +1326,148 @@ export const crystalsDescription: INodeProperties[] = [
 					send: {
 						type: 'query',
 						property: 'zodiac',
+					},
+				},
+			},
+		],
+	},
+	{
+		displayName: 'Options',
+		name: 'options',
+		type: 'collection',
+		placeholder: 'Add Option',
+		default: {},
+		displayOptions: {
+			show: {
+				resource: ['crystals'],
+				operation: ['listCrystalColors'],
+			},
+		},
+		options: [
+			{
+				displayName: 'Language',
+				name: 'lang',
+				type: 'options',
+				options: [
+					{
+						name: 'English',
+						value: 'en',
+					},
+					{
+						name: 'French',
+						value: 'fr',
+					},
+					{
+						name: 'German',
+						value: 'de',
+					},
+					{
+						name: 'Hindi',
+						value: 'hi',
+					},
+					{
+						name: 'Portuguese',
+						value: 'pt',
+					},
+					{
+						name: 'Russian',
+						value: 'ru',
+					},
+					{
+						name: 'Simplified Chinese',
+						value: 'zh-Hans',
+					},
+					{
+						name: 'Spanish',
+						value: 'es',
+					},
+					{
+						name: 'Traditional Chinese',
+						value: 'zh-Hant',
+					},
+					{
+						name: 'Turkish',
+						value: 'tr',
+					},
+				],
+				default: 'en',
+				description:
+					'Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.',
+				routing: {
+					send: {
+						type: 'query',
+						property: 'lang',
+					},
+				},
+			},
+		],
+	},
+	{
+		displayName: 'Options',
+		name: 'options',
+		type: 'collection',
+		placeholder: 'Add Option',
+		default: {},
+		displayOptions: {
+			show: {
+				resource: ['crystals'],
+				operation: ['listCrystalPlanets'],
+			},
+		},
+		options: [
+			{
+				displayName: 'Language',
+				name: 'lang',
+				type: 'options',
+				options: [
+					{
+						name: 'English',
+						value: 'en',
+					},
+					{
+						name: 'French',
+						value: 'fr',
+					},
+					{
+						name: 'German',
+						value: 'de',
+					},
+					{
+						name: 'Hindi',
+						value: 'hi',
+					},
+					{
+						name: 'Portuguese',
+						value: 'pt',
+					},
+					{
+						name: 'Russian',
+						value: 'ru',
+					},
+					{
+						name: 'Simplified Chinese',
+						value: 'zh-Hans',
+					},
+					{
+						name: 'Spanish',
+						value: 'es',
+					},
+					{
+						name: 'Traditional Chinese',
+						value: 'zh-Hant',
+					},
+					{
+						name: 'Turkish',
+						value: 'tr',
+					},
+				],
+				default: 'en',
+				description:
+					'Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.',
+				routing: {
+					send: {
+						type: 'query',
+						property: 'lang',
 					},
 				},
 			},

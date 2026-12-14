@@ -26,7 +26,7 @@ export const languagesDescription: INodeProperties[] = [
 				},
 			},
 			{
-				name: 'List Languages',
+				name: 'List',
 				value: 'listLanguages',
 				action: 'List languages',
 				description: 'List supported response languages',

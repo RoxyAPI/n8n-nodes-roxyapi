@@ -85,7 +85,7 @@ The calculations most products are built on, one row per domain:
 | I-Ching | Cast Reading, List Hexagrams |
 | Crystal and Healing Stone | Get Crystals by Zodiac, Get Crystals by Chakra, Get Birthstones |
 | Dream | Get Dream Symbol, Search Dream Symbols |
-| Angel Number | Get Angel Number, Analyze Number Sequence |
+| Angel Number | Get, Analyze Number Sequence |
 
 ## Can the n8n AI Agent use RoxyAPI as a tool?
 
@@ -447,14 +447,14 @@ Crystal healing API covering the most popular and widely-searched healing crysta
 - **Get Crystals by Chakra**: Crystals by chakra: Chakra healing stones API
 - **Get Crystals by Element**: Crystals by element: Elemental crystal lookup API
 - **Get Birthstones**: Birthstones by month: Birthstone lookup API
-- **Search Crystals**: Search crystals: Crystal search API
+- **Search**: Search crystals: Crystal search API
 - **Get Crystal Pairings**: Crystal pairings: Crystal combination API
 - **Get Daily Crystal**: Daily crystal: Crystal of the day API
 - **Get Random Crystal**: Random crystal: Crystal discovery API
 - **List Crystal Colors**: List crystal colors: Crystal color filter API
 - **List Crystal Planets**: List crystal planets: Planetary ruler filter API
-- **List Crystals**: List all crystals: Crystal healing database API
-- **Get Crystal**: Get crystal by id: Crystal meanings API
+- **List**: List all crystals: Crystal healing database API
+- **Get**: Get crystal by id: Crystal meanings API
 
 ### Dream
 
@@ -470,8 +470,8 @@ Dream interpretation API with a 2,200+ symbol dream dictionary and psychological
 
 Angel numbers API with meanings for 111, 222, 333, 444, 555, 666, 777, 888, 999, 1111, and 75+ sequences covering every common family.
 
-- **List Angel Numbers**: List all angel numbers: Angel number catalog API
-- **Get Angel Number**: Get angel number meaning: Angel number lookup API
+- **List**: List all angel numbers: Angel number catalog API
+- **Get**: Get angel number meaning: Angel number lookup API
 - **Analyze Number Sequence**: Analyze any number sequence: Angel number analysis API
 - **Get Daily Angel Number**: Daily angel number: Angel number of the day API
 
@@ -508,7 +508,7 @@ Branded reports built from the API: a natal chart and more as a print-ready PDF,
 List the response languages accepted by the lang query parameter on every i18n-aware endpoint.
 
 - **Get Field Labels**: Get field labels for a language
-- **List Languages**: List supported response languages
+- **List**: List supported response languages
 <!-- END:OPERATIONS -->
 
 ## License
