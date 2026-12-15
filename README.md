@@ -5,9 +5,11 @@
 [![CI](https://github.com/RoxyAPI/n8n-nodes-roxyapi/actions/workflows/ci.yml/badge.svg)](https://github.com/RoxyAPI/n8n-nodes-roxyapi/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/RoxyAPI/n8n-nodes-roxyapi/blob/main/LICENSE)
 
-**The official RoxyAPI node, [verified by n8n](https://n8n.io/integrations/roxyapi/) and available on n8n Cloud and self-hosted n8n.** One node and one API key cover Western astrology, Vedic astrology, astrology forecasts, Human Design, Chinese astrology and BaZi, feng shui, Mayan astrology, Vastu, numerology, Kabbalah, tarot, biorhythm, Ayurveda, I Ching, crystals, dream interpretation, angel numbers, and city and timezone lookup. Planetary positions are verified against NASA JPL Horizons, and the node runs as a normal workflow step or as a tool for the n8n AI Agent.
+**The official RoxyAPI node, [verified by n8n](https://n8n.io/integrations/roxyapi/) and available on n8n Cloud and self-hosted n8n.** One node and one API key cover 18+ insight domains: Western astrology, Vedic astrology, astrology forecasts, Human Design, Chinese astrology and BaZi, feng shui, Mayan astrology, Vastu, numerology, Kabbalah, tarot, biorhythm, Ayurveda, I Ching, crystals, dream interpretation, angel numbers, and city and timezone lookup. 231 of 231 planet positions verified against NASA JPL Horizons ([benchmark](https://roxyapi.github.io/astrology-api-benchmark/)). The node runs as a normal workflow step or as a tool for the n8n AI Agent.
 
 Build a daily horoscope newsletter, a natal chart on every form submission, a tarot reading chat bot, or an AI astrologer that picks the right calculation on its own, without writing a single HTTP request.
+
+A free daily allowance, no account needed; plans from $39 a month for every domain.
 
 **Start with the [approved AI astrology chatbot template in the n8n workflow library](https://n8n.io/workflows/21165-give-ai-astrology-readings-via-chat-and-telegram-with-roxyapi-gemini-openai-and-claude/).** Select **Use for free** for multi-agent readings on web chat and Telegram, saved birth profiles, compatibility reports and daily forecasts. The template is free; a RoxyAPI key and an AI provider key are required. [Source and setup guide](https://github.com/RoxyAPI/n8n-ai-astrology-chatbot).
 
@@ -129,7 +131,7 @@ Built and tested with the n8n community node toolchain on n8n 2.x. The node has 
 - [API reference](https://roxyapi.com/api-reference): every endpoint with request and response examples
 - [Methodology](https://roxyapi.com/methodology): how accuracy is verified
 - [Remote MCP](https://roxyapi.com/docs/mcp): the same calculations for AI agents and coding assistants
-- [RoxyAPI SDKs](https://roxyapi.com/docs/sdk) for TypeScript, Python, PHP, C# and Go, for code outside n8n
+- [RoxyAPI SDKs](https://roxyapi.com/docs/sdk) for TypeScript, Python, PHP, C#, Go, Rust and Dart, for code outside n8n
 - [n8n community nodes documentation](https://docs.n8n.io/integrations/#community-nodes)
 
 ## Every operation
