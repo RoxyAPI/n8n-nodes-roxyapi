@@ -3974,7 +3974,7 @@ export const astrologyDescription: INodeProperties[] = [
 		default: 'Jupiter',
 		required: true,
 		description:
-			'Planet for the return calculation. Supports Mercury (~88 days), Venus (~225 days), Mars (~687 days), Jupiter (~12 years), and Saturn (~29 years).',
+			'Planet for the return calculation. Time between returns as seen from Earth: Mercury ~1 year, Venus ~1 year, Mars ~687 days (~1.9 years), Jupiter ~12 years, Saturn ~29 years.',
 		routing: {
 			send: {
 				type: 'body',
