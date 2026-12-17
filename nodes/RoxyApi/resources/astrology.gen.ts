@@ -2490,7 +2490,7 @@ export const astrologyDescription: INodeProperties[] = [
 				default: '',
 				placeholder: 'e.g. chiron',
 				description:
-					'Optional comma-separated list of extra bodies to plot beyond the ten classical planets. Allowed values: north-node, chiron, lilith. north-node is the mean lunar node.',
+					'Optional comma-separated list of extra bodies to plot beyond the ten planets (Sun through Pluto). Allowed values: north-node, chiron, lilith. north-node is the mean lunar node.',
 				routing: {
 					send: {
 						type: 'query',
@@ -3345,7 +3345,7 @@ export const astrologyDescription: INodeProperties[] = [
 				default: '',
 				placeholder: 'e.g. chiron,lilith',
 				description:
-					'Optional comma-separated extra bodies to add beyond the 10 classical planets. Allowed values: north-node, chiron, lilith. north-node is the mean lunar node.',
+					'Optional comma-separated extra bodies to add beyond the 10 planets (Sun through Pluto). Allowed values: north-node, chiron, lilith. north-node is the mean lunar node.',
 				routing: {
 					send: {
 						type: 'query',
