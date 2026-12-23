@@ -78,7 +78,7 @@
 		]
 	},
 	"devDependencies": {
-		"@n8n/node-cli": "0.59.11",
+		"@n8n/node-cli": "1.7.3",
 		"@types/node": "^24.0.0",
 		"@types/pluralize": "0.0.33",
 		"eslint": "9.39.5",
