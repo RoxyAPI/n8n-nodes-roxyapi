@@ -514,7 +514,7 @@ export const ayurvedaDescription: INodeProperties[] = [
 				default: '',
 				placeholder: 'e.g. Europe/London',
 				description:
-					'Selects which day counts as current when date is omitted, and which local day sunrise is computed for. Defaults to UTC, so the reading rolls over at 00:00 UTC.',
+					'Send the IANA timezone of the end user (from their device, or cities[0].timezone from /location/search): it decides which local date is today. Selects which day counts as current when date is omitted, and which local day sunrise is computed for.',
 				routing: {
 					send: {
 						type: 'query',

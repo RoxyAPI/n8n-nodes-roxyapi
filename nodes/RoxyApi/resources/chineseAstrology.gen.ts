@@ -1962,7 +1962,7 @@ export const chineseAstrologyDescription: INodeProperties[] = [
 				default: '',
 				placeholder: 'e.g. America/New_York',
 				description:
-					'Selects which day counts as current when date is omitted. Defaults to UTC, so the reading rolls over at 00:00 UTC each day.',
+					'Send the IANA timezone of the end user (from their device, or cities[0].timezone from /location/search): it decides which local date is today. Selects which day counts as current when date is omitted.',
 				routing: {
 					send: {
 						type: 'query',

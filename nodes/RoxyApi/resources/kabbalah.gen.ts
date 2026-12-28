@@ -1083,7 +1083,7 @@ export const kabbalahDescription: INodeProperties[] = [
 				default: '',
 				placeholder: 'e.g. Asia/Jerusalem',
 				description:
-					'IANA name or decimal offset, used only to decide which calendar date it is where the caller is when date is omitted. It does not move the count, which is a calendar count rather than a clock one.',
+					'Send the IANA timezone of the end user (from their device, or cities[0].timezone from /location/search): it decides which local date is today. IANA name or decimal offset, used only to decide which calendar date it is where the caller is when date is omitted.',
 				routing: {
 					send: {
 						type: 'query',

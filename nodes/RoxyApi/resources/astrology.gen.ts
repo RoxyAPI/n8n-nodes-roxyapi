@@ -1850,7 +1850,7 @@ export const astrologyDescription: INodeProperties[] = [
 				default: '',
 				placeholder: 'e.g. America/New_York or 0',
 				description:
-					'Transit timezone: decimal hours from UTC OR IANA name (e.g. "America/New_York"). IANA resolved to the DST-correct offset for the transit date.',
+					'Send the IANA timezone of the end user (from their device, or cities[0].timezone from /location/search): it decides which local date is today. Transit timezone: decimal hours from UTC OR IANA name (e.g. "America/New_York").',
 				routing: {
 					send: {
 						type: 'body',
@@ -5580,7 +5580,7 @@ export const astrologyDescription: INodeProperties[] = [
 				default: '',
 				placeholder: 'e.g. America/New_York',
 				description:
-					'IANA name (e.g. "America/New_York", "Europe/London"), decimal hours (e.g. -5 for EST, 1 for CET), or a fixed UTC offset (e.g. "-05:00"). IANA resolved to the DST-correct offset for the given date.',
+					'Send the IANA timezone of the end user (from their device, or cities[0].timezone from /location/search): it decides which local date is today. IANA name (e.g. "America/New_York", "Europe/London"), decimal hours (e.g. -5 for EST, 1 for CET), or a fixed UTC offset (e.g. "-05:00").',
 				routing: {
 					send: {
 						type: 'query',
@@ -5745,7 +5745,7 @@ export const astrologyDescription: INodeProperties[] = [
 				default: '',
 				placeholder: 'e.g. America/New_York',
 				description:
-					'The clock the day is read on: it decides which events fall on the date, so a transit the evening before in the timezone of the end user is never called today, and which date is current when date is omitted. Defaults to UTC.',
+					'Send the IANA timezone of the end user (from their device, or cities[0].timezone from /location/search): it decides which local date is today',
 				routing: {
 					send: {
 						type: 'query',
@@ -6075,7 +6075,7 @@ export const astrologyDescription: INodeProperties[] = [
 				default: '',
 				placeholder: 'e.g. America/New_York',
 				description:
-					'The clock the month is read on: it decides which events fall inside the calendar month, the date each is dated by, and which month is current when date is omitted. Defaults to UTC.',
+					'Send the IANA timezone of the end user (from their device, or cities[0].timezone from /location/search): it decides which local date is today',
 				routing: {
 					send: {
 						type: 'query',
@@ -7259,7 +7259,7 @@ export const astrologyDescription: INodeProperties[] = [
 				default: '',
 				placeholder: 'e.g. America/New_York',
 				description:
-					'The clock the week is read on: it decides which events fall inside the Monday to Sunday week, the day each is dated by, and which week is current when date is omitted. Defaults to UTC.',
+					'Send the IANA timezone of the end user (from their device, or cities[0].timezone from /location/search): it decides which local date is today',
 				routing: {
 					send: {
 						type: 'query',
@@ -7409,7 +7409,7 @@ export const astrologyDescription: INodeProperties[] = [
 				default: '',
 				placeholder: 'e.g. America/New_York',
 				description:
-					'Selects which year counts as current when year is omitted. Defaults to UTC, so the forecast rolls over at 00:00 UTC on January 1.',
+					'Send the IANA timezone of the end user (from their device, or cities[0].timezone from /location/search): it decides which local date is today. Selects which year counts as current when year is omitted.',
 				routing: {
 					send: {
 						type: 'query',
