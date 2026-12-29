@@ -972,7 +972,7 @@ export const crystalsDescription: INodeProperties[] = [
 				default: '',
 				placeholder: 'e.g. user123',
 				description:
-					'Optional seed for reproducible readings. Same seed + same date = same crystal every time.',
+					'Pass a per-user ID (userId, email hash, session token) so each user gets their own crystal of the day; without one every caller shares the same crystal. Same seed + same date = same crystal every time.',
 				routing: {
 					send: {
 						type: 'body',
@@ -1481,7 +1481,7 @@ export const crystalsDescription: INodeProperties[] = [
 		placeholder: 'e.g. love',
 		required: true,
 		description:
-			'Search query (2-50 characters). Matches words and word beginnings in crystal names, keywords, descriptions, and meaning fields, case and accent insensitive, with typos forgiven.',
+			'Search query (2-50 characters). Matches words and word beginnings, in English or in the request lang, in crystal names, keywords, descriptions, and meaning fields, case and accent insensitive, with typos forgiven.',
 		routing: {
 			send: {
 				type: 'query',

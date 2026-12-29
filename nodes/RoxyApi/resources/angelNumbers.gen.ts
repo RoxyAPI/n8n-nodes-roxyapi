@@ -374,7 +374,7 @@ export const angelNumbersDescription: INodeProperties[] = [
 				default: '',
 				placeholder: 'e.g. user123',
 				description:
-					'Optional seed for reproducible readings. Same seed + same date = same angel number every time.',
+					'Pass a per-user ID (userId, email hash, session token) so each user gets their own angel number of the day; without one every caller shares the same angel number. Same seed + same date = same angel number every time.',
 				routing: {
 					send: {
 						type: 'body',

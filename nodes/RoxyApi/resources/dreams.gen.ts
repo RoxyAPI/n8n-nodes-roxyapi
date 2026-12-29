@@ -110,7 +110,7 @@ export const dreamsDescription: INodeProperties[] = [
 				default: '',
 				placeholder: 'e.g. user123',
 				description:
-					'Optional seed for reproducible readings. Same seed + same date = same symbol every time.',
+					'Pass a per-user ID (userId, email hash, session token) so each user gets their own symbol of the day; without one every caller shares the same symbol. Same seed + same date = same symbol every time.',
 				routing: {
 					send: {
 						type: 'body',

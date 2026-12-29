@@ -264,7 +264,7 @@ export const numerologyDescription: INodeProperties[] = [
 		placeholder: 'e.g. John William Smith',
 		required: true,
 		description:
-			'Full birth name to analyze for missing numbers. A name in any script is converted to Latin letters before it is counted, Cyrillic and Greek as the passport spelling and accents folded to the base letter, and the calculation lists the letters counted.',
+			'Full birth name to analyze for missing numbers. Any script is read; for one that does not write its vowels, send the Latin spelling the person uses.',
 		routing: {
 			send: {
 				type: 'body',
@@ -618,7 +618,7 @@ export const numerologyDescription: INodeProperties[] = [
 		placeholder: 'e.g. Ford',
 		required: true,
 		description:
-			'The business or brand name to evaluate. A name in any script is converted to Latin letters before it is counted, Cyrillic and Greek as the passport spelling and accents folded to the base letter, and the calculation lists the letters counted.',
+			'The business or brand name to evaluate. Any script is read; for one that does not write its vowels, send the Latin spelling the person uses.',
 		routing: {
 			send: {
 				type: 'body',
@@ -804,7 +804,7 @@ export const numerologyDescription: INodeProperties[] = [
 		placeholder: 'e.g. David',
 		required: true,
 		description:
-			'The name to analyze in both systems. A name in any script is converted to Latin letters before it is counted, Cyrillic and Greek as the passport spelling and accents folded to the base letter, and the calculation lists the letters counted.',
+			'The name to analyze in both systems. Any script is read; for one that does not write its vowels, send the Latin spelling the person uses.',
 		routing: {
 			send: {
 				type: 'body',
@@ -897,7 +897,7 @@ export const numerologyDescription: INodeProperties[] = [
 		placeholder: 'e.g. John William Smith',
 		required: true,
 		description:
-			'Full birth name (first, middle, last). A name in any script is converted to Latin letters before it is counted, Cyrillic and Greek as the passport spelling and accents folded to the base letter, and the calculation lists the letters counted.',
+			'Full birth name (first, middle, last). Any script is read; for one that does not write its vowels, send the Latin spelling the person uses.',
 		routing: {
 			send: {
 				type: 'body',
@@ -2062,7 +2062,7 @@ export const numerologyDescription: INodeProperties[] = [
 				default: '',
 				placeholder: 'e.g. John William Smith',
 				description:
-					'Full birth name (checks Expression, Soul Urge, Personality). A name in any script is converted to Latin letters before it is counted, Cyrillic and Greek as the passport spelling and accents folded to the base letter, and the calculation lists the letters counted.',
+					'Full birth name (checks Expression, Soul Urge, Personality). Any script is read; for one that does not write its vowels, send the Latin spelling the person uses.',
 				routing: {
 					send: {
 						type: 'body',
@@ -2537,7 +2537,7 @@ export const numerologyDescription: INodeProperties[] = [
 				default: '',
 				placeholder: 'e.g. user123',
 				description:
-					'Optional seed for reproducible readings. Same seed + same date = same number every time.',
+					'Pass a per-user ID (userId, email hash, session token) so each user gets their own number of the day; without one every caller shares the same number. Same seed + same date = same number every time.',
 				routing: {
 					send: {
 						type: 'body',

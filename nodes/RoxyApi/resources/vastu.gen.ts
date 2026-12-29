@@ -445,7 +445,7 @@ export const vastuDescription: INodeProperties[] = [
 					numberPrecision: 6,
 				},
 				description:
-					'Where the main door sits along the facing side, as a fraction from 0 to 1 measured from the corner the chapter starts that side at: the north-east for an east facing, the south-east for a south facing, the south-west for a west facing and the north-west for a north facing',
+					'Where the main door sits along the facing side, as a fraction from 0 to 1 running clockwise round the plot, so from the north-east corner on an east facing',
 				routing: {
 					send: {
 						type: 'body',
@@ -536,7 +536,7 @@ export const vastuDescription: INodeProperties[] = [
 				],
 				default: '81-pada',
 				description:
-					'Which division of the ground to read: 81-pada is the Paramasayika of Brihat Samhita 53.42, the grid the chapter numbers and names every devata on, and 64-pada is the Manduka of 53.55, for which the chapter gives structure only and no devata names. Defaults to 81-pada.',
+					'Which division of the ground to read. 81-pada is the Paramasayika of Brihat Samhita 53.42, the grid the chapter numbers and names every devata on, and 64-pada is the Manduka of 53.55, for which the chapter gives structure only and no devata names. Defaults to 81-pada.',
 				routing: {
 					send: {
 						type: 'body',
@@ -1473,7 +1473,7 @@ export const vastuDescription: INodeProperties[] = [
 				],
 				default: '81-pada',
 				description:
-					'Which division of the ground to read: 81-pada is the Paramasayika of Brihat Samhita 53.42, the grid the chapter numbers and names every devata on, and 64-pada is the Manduka of 53.55, for which the chapter gives structure only and no devata names. Defaults to 81-pada.',
+					'Which division of the ground to read. 81-pada is the Paramasayika of Brihat Samhita 53.42, the grid the chapter numbers and names every devata on, and 64-pada is the Manduka of 53.55, for which the chapter gives structure only and no devata names. Defaults to 81-pada.',
 				routing: {
 					send: {
 						type: 'body',

@@ -769,7 +769,7 @@ export const tarotDescription: INodeProperties[] = [
 				default: '',
 				placeholder: 'e.g. reading-2f9c1a',
 				description:
-					'Optional seed for reproducible results. The same seed always draws the same card, whatever the question, so build it from your user and the question (for example user-42: plus a hash of the question) to give each question one answer.',
+					'Optional seed. One seed draws the same card whatever the question, so build it from the user and the question (user-42: plus a hash of the question) to give each question one answer.',
 				routing: {
 					send: {
 						type: 'body',
@@ -1094,7 +1094,7 @@ export const tarotDescription: INodeProperties[] = [
 				default: '',
 				placeholder: 'e.g. user123',
 				description:
-					'Optional seed for reproducible readings. Same seed + same date = same card every time.',
+					'Pass a per-user ID (userId, email hash, session token) so each user gets their own card of the day; without one every caller shares the same card. Same seed + same date = same card every time.',
 				routing: {
 					send: {
 						type: 'body',

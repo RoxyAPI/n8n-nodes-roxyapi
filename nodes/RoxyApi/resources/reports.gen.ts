@@ -207,7 +207,7 @@ export const reportsDescription: INodeProperties[] = [
 		default: 'male',
 		required: true,
 		description:
-			'Subject sex, used only to pick the luck-pillar direction: a male born in a yang-stem year and a female born in a yin-stem year run forward through the sexagenary cycle, and the other two combinations run backward. It affects nothing else in the response.',
+			'Subject sex, used only to pick the luck-pillar direction. A male born in a yang-stem year and a female born in a yin-stem year run forward through the sexagenary cycle, and the other two combinations run backward.',
 		routing: {
 			send: {
 				type: 'body',
