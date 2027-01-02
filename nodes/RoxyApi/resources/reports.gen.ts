@@ -389,8 +389,16 @@ export const reportsDescription: INodeProperties[] = [
 						value: 'ru',
 					},
 					{
+						name: 'Simplified Chinese',
+						value: 'zh-Hans',
+					},
+					{
 						name: 'Spanish',
 						value: 'es',
+					},
+					{
+						name: 'Traditional Chinese',
+						value: 'zh-Hant',
 					},
 					{
 						name: 'Turkish',
@@ -399,7 +407,7 @@ export const reportsDescription: INodeProperties[] = [
 				],
 				default: 'en',
 				description:
-					'Report language (BCP 47): the labels, headings and readings are written in it. Supported: en, tr, de, es, hi, pt, fr, ru.',
+					'Report language (BCP 47): the labels, headings and readings are written in it. Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.',
 				routing: {
 					send: {
 						type: 'query',
@@ -668,8 +676,16 @@ export const reportsDescription: INodeProperties[] = [
 						value: 'ru',
 					},
 					{
+						name: 'Simplified Chinese',
+						value: 'zh-Hans',
+					},
+					{
 						name: 'Spanish',
 						value: 'es',
+					},
+					{
+						name: 'Traditional Chinese',
+						value: 'zh-Hant',
 					},
 					{
 						name: 'Turkish',
@@ -678,7 +694,7 @@ export const reportsDescription: INodeProperties[] = [
 				],
 				default: 'en',
 				description:
-					'Report language (BCP 47): the labels, headings and readings are written in it. Supported: en, tr, de, es, hi, pt, fr, ru.',
+					'Report language (BCP 47): the labels, headings and readings are written in it. Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.',
 				routing: {
 					send: {
 						type: 'query',
@@ -1030,8 +1046,16 @@ export const reportsDescription: INodeProperties[] = [
 						value: 'ru',
 					},
 					{
+						name: 'Simplified Chinese',
+						value: 'zh-Hans',
+					},
+					{
 						name: 'Spanish',
 						value: 'es',
+					},
+					{
+						name: 'Traditional Chinese',
+						value: 'zh-Hant',
 					},
 					{
 						name: 'Turkish',
@@ -1040,7 +1064,7 @@ export const reportsDescription: INodeProperties[] = [
 				],
 				default: 'en',
 				description:
-					'Report language (BCP 47): the labels, headings and readings are written in it. Supported: en, tr, de, es, hi, pt, fr, ru.',
+					'Report language (BCP 47): the labels, headings and readings are written in it. Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.',
 				routing: {
 					send: {
 						type: 'query',
@@ -1296,8 +1320,16 @@ export const reportsDescription: INodeProperties[] = [
 						value: 'ru',
 					},
 					{
+						name: 'Simplified Chinese',
+						value: 'zh-Hans',
+					},
+					{
 						name: 'Spanish',
 						value: 'es',
+					},
+					{
+						name: 'Traditional Chinese',
+						value: 'zh-Hant',
 					},
 					{
 						name: 'Turkish',
@@ -1306,7 +1338,7 @@ export const reportsDescription: INodeProperties[] = [
 				],
 				default: 'en',
 				description:
-					'Report language (BCP 47): the labels, headings and readings are written in it. Supported: en, tr, de, es, hi, pt, fr, ru.',
+					'Report language (BCP 47): the labels, headings and readings are written in it. Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.',
 				routing: {
 					send: {
 						type: 'query',
@@ -1598,8 +1630,16 @@ export const reportsDescription: INodeProperties[] = [
 						value: 'ru',
 					},
 					{
+						name: 'Simplified Chinese',
+						value: 'zh-Hans',
+					},
+					{
 						name: 'Spanish',
 						value: 'es',
+					},
+					{
+						name: 'Traditional Chinese',
+						value: 'zh-Hant',
 					},
 					{
 						name: 'Turkish',
@@ -1608,7 +1648,7 @@ export const reportsDescription: INodeProperties[] = [
 				],
 				default: 'en',
 				description:
-					'Report language (BCP 47): the labels, headings and readings are written in it. Supported: en, tr, de, es, hi, pt, fr, ru.',
+					'Report language (BCP 47): the labels, headings and readings are written in it. Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.',
 				routing: {
 					send: {
 						type: 'query',
@@ -1886,8 +1926,16 @@ export const reportsDescription: INodeProperties[] = [
 						value: 'ru',
 					},
 					{
+						name: 'Simplified Chinese',
+						value: 'zh-Hans',
+					},
+					{
 						name: 'Spanish',
 						value: 'es',
+					},
+					{
+						name: 'Traditional Chinese',
+						value: 'zh-Hant',
 					},
 					{
 						name: 'Turkish',
@@ -1896,7 +1944,7 @@ export const reportsDescription: INodeProperties[] = [
 				],
 				default: 'en',
 				description:
-					'Report language (BCP 47): the labels, headings and readings are written in it. Supported: en, tr, de, es, hi, pt, fr, ru.',
+					'Report language (BCP 47): the labels, headings and readings are written in it. Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.',
 				routing: {
 					send: {
 						type: 'query',
@@ -2126,8 +2174,16 @@ export const reportsDescription: INodeProperties[] = [
 						value: 'ru',
 					},
 					{
+						name: 'Simplified Chinese',
+						value: 'zh-Hans',
+					},
+					{
 						name: 'Spanish',
 						value: 'es',
+					},
+					{
+						name: 'Traditional Chinese',
+						value: 'zh-Hant',
 					},
 					{
 						name: 'Turkish',
@@ -2136,7 +2192,7 @@ export const reportsDescription: INodeProperties[] = [
 				],
 				default: 'en',
 				description:
-					'Report language (BCP 47): the labels, headings and readings are written in it. Supported: en, tr, de, es, hi, pt, fr, ru.',
+					'Report language (BCP 47): the labels, headings and readings are written in it. Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.',
 				routing: {
 					send: {
 						type: 'query',
@@ -2277,8 +2333,16 @@ export const reportsDescription: INodeProperties[] = [
 						value: 'ru',
 					},
 					{
+						name: 'Simplified Chinese',
+						value: 'zh-Hans',
+					},
+					{
 						name: 'Spanish',
 						value: 'es',
+					},
+					{
+						name: 'Traditional Chinese',
+						value: 'zh-Hant',
 					},
 					{
 						name: 'Turkish',
@@ -2287,7 +2351,7 @@ export const reportsDescription: INodeProperties[] = [
 				],
 				default: 'en',
 				description:
-					'Report language (BCP 47): the labels, headings and readings are written in it. Supported: en, tr, de, es, hi, pt, fr, ru.',
+					'Report language (BCP 47): the labels, headings and readings are written in it. Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.',
 				routing: {
 					send: {
 						type: 'query',
@@ -2666,8 +2730,16 @@ export const reportsDescription: INodeProperties[] = [
 						value: 'ru',
 					},
 					{
+						name: 'Simplified Chinese',
+						value: 'zh-Hans',
+					},
+					{
 						name: 'Spanish',
 						value: 'es',
+					},
+					{
+						name: 'Traditional Chinese',
+						value: 'zh-Hant',
 					},
 					{
 						name: 'Turkish',
@@ -2676,7 +2748,7 @@ export const reportsDescription: INodeProperties[] = [
 				],
 				default: 'en',
 				description:
-					'Report language (BCP 47): the labels, headings and readings are written in it. Supported: en, tr, de, es, hi, pt, fr, ru.',
+					'Report language (BCP 47): the labels, headings and readings are written in it. Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.',
 				routing: {
 					send: {
 						type: 'query',
